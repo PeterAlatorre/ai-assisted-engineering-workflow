@@ -18,3 +18,7 @@ Open the corresponding `SKILL.md` when starting a task. The instructions work as
 - [Ticket Triage](examples/ticket-triage.md) demonstrates a Claude-on-Bedrock integration, a reproducible evaluation, and privacy-conscious operational metrics.
 
 The case studies use public repositories and synthetic fixtures. The Product Owner handoffs are examples.
+
+## Practice exercise
+
+- [Review a shipping-threshold change](examples/practice-exercise.md) is a local, under-15-minute walkthrough of implementation, PR review, and Product Owner handoff using a synthetic Python example.
